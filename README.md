@@ -3,18 +3,6 @@
 - 🔭 Atualmente trabalho como analista de dados.
 - 🌱 Estou me desenvolvendo na área de DBA.
 - 📫 Contate-me no email: gabrielmaia20032000@gmail.com
-
-<div>
-  <a href="https://beacons.ai/DeveloperMaia">
-  <img height="180em"src="https://github-readme-stats.vercel.app/api?username=DeveloperMaia&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DeveloperMaia&layout=compact&langs_count=16&theme=dark"/>
-</div>
-  
-  <div style="display: inline_block"><br>
-  
-  <img align="center" height="30" width="30" src="https://cdn.icon-icons.com/icons2/2107/PNG/512/file_type_vscode_icon_130084.png" />
-  <img align="center" height="30" width="30" src="https://blog.sqlauthority.com/wp-content/uploads/2016/03/configuration.png" />  
-   </div>
   
 <br>
  
